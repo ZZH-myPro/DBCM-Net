@@ -32,7 +32,7 @@ settings=(
   --acc_seq_len 1800 --loc_seq_len 260
   --modality both --ensemble combined
   --aug --balanced_sampling
-  --aug_p_time 0.5 --aug_p_rotation 0.5 --aug_p_shift 0.3 --aug_shift_max 0.3
+  --aug_p_time 0.2 --aug_p_rotation 0.2 --aug_p_shift 0.1 --aug_shift_max 0.1
   --threshold auto --seed 42
   --num_workers 0 --device auto --torch_threads 0
   --reject_short_acc --progress
